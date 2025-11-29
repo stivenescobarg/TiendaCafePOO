@@ -3,7 +3,7 @@
  */
 public class TiendaCafe {
     public static void main(String[] args) {
-        System.out.println("BIENVENIDO A LA TIENDA DE CAFÉ COLOMBIANO 🏪");
+        System.out.println("BIENVENIDO A LA TIENDA DE CAFÉ COLOMBIANO");
         System.out.println("===============================================\n");
         
         // Crear instancias de cafés de diferentes regiones de Colombia
@@ -36,6 +36,13 @@ public class TiendaCafe {
         
         cafeNariño.actualizarCantidad(20.0f);
         cafeNariño.mostrarInformacion();
+
+                // Aplicar descuento (para demostrar el método de la rama mejoras)
+        System.out.println("\nAPLICANDO DESCUENTO ESPECIAL:");
+        System.out.println("===============================\n");
+        
+        cafeHuila.aplicarDescuento(15); // 15% de descuento
+        cafeHuila.mostrarInformacion();
         
         // Calcular valor total del inventario
         System.out.println("\nRESUMEN FINAL DEL INVENTARIO:");
@@ -47,6 +54,6 @@ public class TiendaCafe {
         
         System.out.println("Valor total del inventario: $" + 
                           String.format("%,.0f", valorTotal) + " COP");
-        System.out.println("\n¡Gracias por visitar nuestra tienda de café colombiano! ☕");
+        System.out.println("\n¡Gracias por visitar nuestra tienda de café colombiano!");
     }
 }
