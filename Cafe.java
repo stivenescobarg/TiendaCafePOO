@@ -41,6 +41,18 @@ public class Cafe {
             System.out.println("Error: La cantidad no puede ser negativa");
         }
     }
+
+        // Método para aplicar descuento (para la rama mejoras)
+    public void aplicarDescuento(double porcentaje) {
+        if (porcentaje > 0 && porcentaje <= 100) {
+            double descuento = this.precioPorKilo * (porcentaje / 100);
+            this.precioPorKilo -= descuento;
+            System.out.println("Descuento aplicado: " + porcentaje + "%");
+            System.out.println("Nuevo precio por kilo: $" + String.format("%,.0f", this.precioPorKilo) + " COP");
+        } else {
+            System.out.println("Error: El porcentaje de descuento debe estar entre 0 y 100");
+        }
+    }
     
     // Getters
     public String getNombre() {
